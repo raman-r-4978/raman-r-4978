@@ -28,3 +28,5 @@ section { border-top: 1px solid var(--line); margin-top: 2.5rem; padding-top: 1r
 article + article { margin-top: 1.75rem; }
 article p { margin: 0.25rem 0 0; }
 .meta { color: var(--muted); font-size: 0.9rem; }
+ul { margin: 0.5rem 0 0; padding-left: 1.2rem; }
+li + li { margin-top: 0.3rem; }
