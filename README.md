@@ -4,17 +4,17 @@
 
 I have 10+ years of experience at Zoho building production NLP, speech and LLM systems from the ground up.
 
-- 🔭 **Now:** leading post-training and reinforcement learning for Zoho's in-house LLM
-- 🗣️ **Speech:** built Zoho's first speech recognition system, integrated into 12+ products
-- 👥 **Team:** leading five applied ML engineers
+- 🔭 **Now:** building Zoho's in-house LLM, from post-training and reinforcement learning to parts of pre-training
+- 🗣️ **Speech:** built Zoho's first speech recognition system, integrated into 14+ products
+- 👥 **Team:** set up Zoho's LLM team and lead five applied ML engineers
 
 ## Experience
 
 **Zoho Corporation, Zoho Labs AI**
 
-- **Team Lead, LLM Post-Training & RL** (Nov 2024 – present): post-training and RL for Zoho's first in-house LLM, including dataset curation, training pipelines and evaluation.
+- **Team Lead, LLM Post-Training & RL** (Nov 2024 – present): established the development of Zoho's first in-house LLM, spanning data strategy, architecture selection, training, evaluation and hiring.
 - **Team Lead, Speech Processing** (Feb 2024 – Nov 2024): offline and streaming speech recognition across Zoho products.
-- **Speech Recognition Engineer** (Oct 2020 – Feb 2024): built Zoho's first speech recognition system, integrated into 12+ products.
+- **Speech Recognition Engineer** (Oct 2020 – Feb 2024): built Zoho's first speech recognition system, integrated into 14+ products.
 - **NLP & Information Retrieval Engineer** (Jan 2017 – Oct 2020): vector-based QA retrieval, text classification and text-analysis APIs.
 
 ## 🛠️ Tech Stack
