@@ -1,0 +1,30 @@
+:root {
+  color-scheme: light dark;
+  --bg: #fcfcfb;
+  --text: #1d1d1f;
+  --muted: #66666e;
+  --line: #e4e4e2;
+  --link: #1f5fbf;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #131315; --text: #ececee; --muted: #9b9ba3; --line: #2c2c31; --link: #82b1ff; }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 1.0625rem/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main { max-width: 40rem; margin: 0 auto; padding: 4rem 1.25rem; }
+h1 { margin: 0; font-size: 2.5rem; line-height: 1.15; letter-spacing: -0.02em; }
+h2 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); }
+h3 { margin: 0; font-size: 1.1rem; }
+.lead { font-size: 1.2rem; color: var(--muted); margin: 0.5rem 0 1.5rem; }
+nav { display: flex; flex-wrap: wrap; gap: 1.25rem; }
+a { color: var(--link); text-underline-offset: 0.2em; }
+section { border-top: 1px solid var(--line); margin-top: 2.5rem; padding-top: 1rem; }
+article + article { margin-top: 1.75rem; }
+article p { margin: 0.25rem 0 0; }
+.meta { color: var(--muted); font-size: 0.9rem; }
