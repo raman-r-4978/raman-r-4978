@@ -2,20 +2,20 @@
 
 **Senior Deep Learning / Research Engineer** · Chennai, India
 
-I have 10+ years of experience at Zoho building production NLP, speech and LLM systems from the ground up.
+I've spent 10+ years at Zoho building NLP, speech and LLM systems from scratch and getting them into production.
 
-- 🔭 **Now:** building Zoho's in-house LLM, from post-training and reinforcement learning to parts of pre-training
-- 🗣️ **Speech:** built Zoho's first speech recognition system, integrated into 14+ products
-- 👥 **Team:** set up Zoho's LLM team and lead five applied ML engineers
+- 🔭 **Now:** working on Zoho's in-house LLM, mostly post-training and RL with some pre-training too
+- 🗣️ **Speech:** built Zoho's first speech recognition system, now in 14+ products
+- 👥 **Team:** set up our LLM team and lead five applied ML engineers
 
 ## Experience
 
 **Zoho Corporation, Zoho Labs AI**
 
-- **Team Lead, LLM Post-Training & RL** (Nov 2024 – present): established the development of Zoho's first in-house LLM, spanning data strategy, architecture selection, training, evaluation and hiring.
-- **Team Lead, Speech Processing** (Feb 2024 – Nov 2024): offline and streaming speech recognition across Zoho products.
-- **Speech Recognition Engineer** (Oct 2020 – Feb 2024): built Zoho's first speech recognition system, integrated into 14+ products.
-- **NLP & Information Retrieval Engineer** (Jan 2017 – Oct 2020): vector-based QA retrieval, text classification and text-analysis APIs.
+- **Team Lead, LLM Post-Training & RL** (Nov 2024 to present): started Zoho's first in-house LLM effort and handled data, architecture, training, evaluation and hiring.
+- **Team Lead, Speech Processing** (Feb 2024 to Nov 2024): shipped offline and streaming speech recognition across Zoho products.
+- **Speech Recognition Engineer** (Oct 2020 to Feb 2024): built Zoho's first speech recognition system and helped bring it to 14+ products.
+- **NLP & Information Retrieval Engineer** (Jan 2017 to Oct 2020): worked on vector search for question answering, text classification and text analysis APIs.
 
 ## 🛠️ Tech Stack
 
@@ -41,7 +41,7 @@ I have 10+ years of experience at Zoho building production NLP, speech and LLM s
 
 ## Education
 
-B.Tech, Information Technology, Sri Ramakrishna Engineering College, Coimbatore (2013 – 2017)
+B.Tech, Information Technology, Sri Ramakrishna Engineering College, Coimbatore (2013 to 2017)
 
 ## Contact
 
