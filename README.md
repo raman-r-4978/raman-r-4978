@@ -4,6 +4,10 @@
 
 I have 10+ years of experience at Zoho building production NLP, speech and LLM systems from the ground up. I currently lead post-training and reinforcement learning for Zoho's in-house LLM, managing a team of five applied ML engineers.
 
+- 🔭 **Now:** leading post-training and reinforcement learning for Zoho's in-house LLM
+- 🗣️ **Speech:** built Zoho's first speech recognition system, integrated into 12+ products
+- 👥 **Team:** leading five applied ML engineers
+
 ## Experience
 
 **Zoho Corporation, Zoho Labs AI**
@@ -13,11 +17,9 @@ I have 10+ years of experience at Zoho building production NLP, speech and LLM s
 - **Speech Recognition Engineer** (Oct 2020 – Feb 2024): built Zoho's first speech recognition system, integrated into 12+ products.
 - **NLP & Information Retrieval Engineer** (Jan 2017 – Oct 2020): vector-based QA retrieval, text classification and text-analysis APIs.
 
-## Skills
-
-- **Focus:** LLM pre-training and post-training (SFT, preference optimisation, PPO, GRPO), ASR, NLP, retrieval and vector search, model evaluation
-
 ## 🛠️ Tech Stack
+
+**Focus:** LLM pre-training and post-training (SFT, preference optimisation, PPO, GRPO), ASR, NLP, retrieval and vector search, model evaluation
 
 <div align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -43,4 +45,4 @@ B.Tech, Information Technology, Sri Ramakrishna Engineering College, Coimbatore 
 
 ## Contact
 
-[ramanrajarathinam@gmail.com](mailto:ramanrajarathinam@gmail.com) · [github.com/raman-rajarathinam](https://github.com/raman-rajarathinam)
+[LinkedIn](https://www.linkedin.com/in/raman-r-a02b8810a/) · [ramanrajarathinam@gmail.com](mailto:ramanrajarathinam@gmail.com) · [github.com/raman-rajarathinam](https://github.com/raman-rajarathinam)
