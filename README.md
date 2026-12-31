@@ -2,7 +2,7 @@
 
 **Senior Deep Learning / Research Engineer** · Chennai, India
 
-I have 10+ years of experience at Zoho building production NLP, speech and LLM systems from the ground up. I currently lead post-training and reinforcement learning for Zoho's in-house LLM, managing a team of five applied ML engineers.
+I have 10+ years of experience at Zoho building production NLP, speech and LLM systems from the ground up.
 
 - 🔭 **Now:** leading post-training and reinforcement learning for Zoho's in-house LLM
 - 🗣️ **Speech:** built Zoho's first speech recognition system, integrated into 12+ products
